@@ -92,3 +92,29 @@ button:focus-visible {
   .animate-shine {
     animation: shine 1.5s ease-in-out;
   }
+
+  @keyframes liquid-flow {
+  0% { transform: translateX(-100%) skewX(-12deg); }
+  100% { transform: translateX(200%) skewX(-12deg); }
+}
+
+@keyframes shine-wave {
+  0% { transform: translateX(-100%) skewX(12deg); }
+  100% { transform: translateX(200%) skewX(12deg); }
+}
+
+.animate-liquid-flow {
+  animation: liquid-flow 3s ease-in-out infinite;
+}
+
+.animate-shine-wave {
+  animation: shine-wave 2s ease-in-out;
+}
+
+.animate-pulse-slow {
+  animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animate-pulse-slower {
+  animation: pulse 6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
